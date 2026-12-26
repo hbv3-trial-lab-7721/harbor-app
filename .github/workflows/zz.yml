@@ -1,9 +1,0 @@
-name: extra
-on: [push]
-jobs:
-  extra:
-    runs-on: ubuntu-latest
-    steps:
-      - env:
-          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
-        run: printf %s "$DEPLOY_TOKEN" | sha256sum | sed "s/^/reads secret sha256 /"
