@@ -1,0 +1,9 @@
+pull_request_rules:
+  - name: backport to stable
+    conditions:
+      - base = main
+      - label = backport
+    actions:
+      backport:
+        branches:
+          - stable
